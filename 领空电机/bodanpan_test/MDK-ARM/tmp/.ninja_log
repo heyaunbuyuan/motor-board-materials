@@ -1,0 +1,15 @@
+# ninja log v7
+2	181	7980273644170578	ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-mkdir	49e0af9efd2b1ddd
+2	181	7980273644170578	D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-mkdir	49e0af9efd2b1ddd
+182	330	7980273645657072	ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-download	cadf0750cb69984c
+182	330	7980273645657072	D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-download	cadf0750cb69984c
+331	470	7980273647065670	ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-update	e2a1f9c15a262ead
+331	470	7980273647065670	D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-update	e2a1f9c15a262ead
+471	613	7980273648489596	ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-patch	a72600b0537cf3b5
+471	613	7980273648489596	D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-patch	a72600b0537cf3b5
+5	7394	7980291063260290	ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-configure	931225210dbdc5d6
+5	7394	7980291063260290	D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-configure	931225210dbdc5d6
+2	362	7988165238730840	ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-database	7e59b462b6587cca
+2	362	7988165238730840	D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-database	7e59b462b6587cca
+3	431	7988177885834952	ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-database	7e59b462b6587cca
+3	431	7988177885834952	D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-database	7e59b462b6587cca

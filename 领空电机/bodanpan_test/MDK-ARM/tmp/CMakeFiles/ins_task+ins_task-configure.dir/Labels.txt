@@ -1,0 +1,10 @@
+# Target labels
+ ins_task+ins_task
+# Source files and their labels
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/ins_task+ins_task-configure
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/ins_task+ins_task-configure.rule
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-configure.rule
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-patch.rule
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-update.rule
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-download.rule
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-mkdir.rule

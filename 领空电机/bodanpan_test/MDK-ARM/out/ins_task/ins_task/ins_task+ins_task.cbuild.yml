@@ -1,0 +1,428 @@
+build:
+  generated-by: csolution version 2.13.0+p3-g40b6564e
+  solution: ../../../ins_task.csolution.yml
+  project: ../../../ins_task.cproject.yml
+  context: ins_task+ins_task
+  compiler: AC6@6.24.0
+  device: STMicroelectronics::STM32F407IGHx
+  device-pack: Keil::STM32F4xx_DFP@3.1.1
+  device-books:
+    - name: https://www.st.com/resource/en/reference_manual/rm0090-stm32f405415-stm32f407417-stm32f427437-and-stm32f429439-advanced-armbased-32bit-mcus-stmicroelectronics.pdf
+      title: STM32F405/415 STM32F407/417 STM32F427/437 STM32F429/439 Reference Manual
+    - name: https://www.st.com/resource/en/datasheet/stm32f405rg.pdf
+      title: STM32F405/407 Datasheet
+    - name: https://www.st.com/resource/en/user_manual/um1725-description-of-stm32f4-hal-and-lowlayer-drivers-stmicroelectronics.pdf
+      title: STM32F4xx HAL Drivers
+    - name: https://developer.arm.com/documentation/dui0553/latest
+      title: Cortex-M4 Generic User Guide
+  dbgconf:
+    - file: ../../../.cmsis/ins_task+ins_task.dbgconf
+      version: 1.0.1
+      status: missing file
+  processor:
+    dsp: on
+    endian: little
+    fpu: sp
+    core: Cortex-M4
+  packs:
+    - pack: ARM::CMSIS@6.3.0
+      path: ${CMSIS_PACK_ROOT}/ARM/CMSIS/6.3.0
+    - pack: Keil::STM32F4xx_DFP@3.1.1
+      path: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/3.1.1
+  optimize: debug
+  debug: on
+  misc:
+    ASM:
+      - -masm=auto
+    C:
+      - -std=c99
+      - -fno-rtti
+      - -funsigned-char
+      - -fshort-enums
+      - -fshort-wchar
+      - -ffunction-sections
+      - -Wno-packed
+      - -Wno-missing-variable-declarations
+      - -Wno-missing-prototypes
+      - -Wno-missing-noreturn
+      - -Wno-sign-conversion
+      - -Wno-nonportable-include-path
+      - -Wno-reserved-id-macro
+      - -Wno-unused-macros
+      - -Wno-documentation-unknown-command
+      - -Wno-documentation
+      - -Wno-license-management
+      - -Wno-parentheses-equality
+    CPP:
+      - -xc++
+      - -std=c++11
+      - -fno-exceptions
+      - -fno-rtti
+      - -funsigned-char
+      - -fshort-enums
+      - -fshort-wchar
+      - -ffunction-sections
+      - -Wno-packed
+      - -Wno-missing-variable-declarations
+      - -Wno-missing-prototypes
+      - -Wno-missing-noreturn
+      - -Wno-sign-conversion
+      - -Wno-nonportable-include-path
+      - -Wno-reserved-id-macro
+      - -Wno-unused-macros
+      - -Wno-documentation-unknown-command
+      - -Wno-documentation
+      - -Wno-license-management
+      - -Wno-parentheses-equality
+    Link:
+      - --map
+      - --load_addr_map_info
+      - --xref
+      - --callgraph
+      - --symbols
+      - --info sizes
+      - --info totals
+      - --info unused
+      - --info veneers
+      - --strict
+      - --summary_stderr
+      - --info summarysizes
+  define:
+    - USE_HAL_DRIVER
+    - STM32F407xx
+    - __clang__
+    - ARM_MATH_CM4
+    - __FPU_PRESENT: 1
+    - ARM_MATH_MATRIX_CHECK
+    - ARM_MATH_ROUNDING
+    - __TARGET_FPU_VFP
+    - STM32F407xx
+    - _RTE_
+  define-asm:
+    - STM32F407xx
+    - _RTE_
+  add-path:
+    - ../../../../Inc
+    - ../../../../Drivers/STM32F4xx_HAL_Driver/Inc
+    - ../../../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
+    - ../../../../Middlewares/Third_Party/FreeRTOS/Source/include
+    - ../../../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS
+    - ../../../../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F
+    - ../../../../Drivers/CMSIS/Device/ST/STM32F4xx/Include
+    - ../../../../Drivers/CMSIS/Include
+    - ../../../../application
+    - ../../../../bsp/boards
+    - ../../../../components/Include
+    - ../../../../bsp
+    - ../../../RTE/_ins_task
+    - ${CMSIS_PACK_ROOT}/ARM/CMSIS/6.3.0/CMSIS/Core/Include
+  add-path-asm:
+    - ../../../RTE/_ins_task
+    - ${CMSIS_PACK_ROOT}/ARM/CMSIS/6.3.0/CMSIS/Core/Include
+  output-dirs:
+    intdir: ../../../tmp
+    outdir: .
+    rtedir: ../../../RTE
+  output:
+    - type: elf
+      file: ins_task.axf
+    - type: comp-db
+      file: compile_commands.json
+  components:
+    - component: ARM::CMSIS:CORE@6.2.0
+      condition: ARMv6_7_8-M Device
+      from-pack: ARM::CMSIS@6.3.0
+      selected-by: ARM::CMSIS:CORE
+      files:
+        - file: ${CMSIS_PACK_ROOT}/ARM/CMSIS/6.3.0/CMSIS/Core/Include
+          category: include
+          version: 6.2.0
+        - file: ${CMSIS_PACK_ROOT}/ARM/CMSIS/6.3.0/CMSIS/Core/Include/tz_context.h
+          category: header
+          version: 6.2.0
+        - file: ${CMSIS_PACK_ROOT}/ARM/CMSIS/6.3.0/CMSIS/Core/Template/ARMv8-M/main_s.c
+          category: sourceC
+          attr: template
+          version: 1.1.1
+          select: Secure mode 'main' module for ARMv8-M
+        - file: ${CMSIS_PACK_ROOT}/ARM/CMSIS/6.3.0/CMSIS/Core/Template/ARMv8-M/tz_context.c
+          category: sourceC
+          attr: template
+          version: 1.1.1
+          select: RTOS Context Management (TrustZone for ARMv8-M)
+        - file: ${CMSIS_PACK_ROOT}/ARM/CMSIS/6.3.0/CMSIS/Documentation/html/Core/index.html
+          category: doc
+          version: 6.2.0
+  linker:
+    script: ../../../ins_task_ins_task.sct
+  groups:
+    - group: Application/MDK-ARM
+      files:
+        - file: ../../../startup_stm32f407xx.s
+          category: sourceAsm
+    - group: Application/User
+      files:
+        - file: ../../../../Src/main.c
+          category: sourceC
+        - file: ../../../../Src/gpio.c
+          category: sourceC
+        - file: ../../../../Src/freertos.c
+          category: sourceC
+        - file: ../../../../Src/can.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Src/dma.c
+          category: sourceC
+        - file: ../../../../Src/i2c.c
+          category: sourceC
+        - file: ../../../../Src/spi.c
+          category: sourceC
+        - file: ../../../../Src/tim.c
+          category: sourceC
+        - file: ../../../../Src/usart.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Src/stm32f4xx_it.c
+          category: sourceC
+        - file: ../../../../Src/stm32f4xx_hal_msp.c
+          category: sourceC
+        - file: ../../../../Src/stm32f4xx_hal_timebase_tim.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+    - group: Drivers/CMSIS
+      files:
+        - file: ../../../../Src/system_stm32f4xx.c
+          category: sourceC
+    - group: application
+      files:
+        - file: ../../../../application/INS_task.c
+          category: sourceC
+        - file: ../../../../application/led_flow_task.c
+          category: sourceC
+        - file: ../../../../application/test_task.c
+          category: sourceC
+    - group: algorithm
+      files:
+        - file: ../../../../components/algorithm/user_lib.c
+          category: sourceC
+        - file: ../../../../components/algorithm/MahonyAHRS.c
+          category: sourceC
+        - file: ../../../../components/algorithm/AHRS.lib
+          category: library
+        - file: ../../../../components/algorithm/AHRS_middleware.c
+          category: sourceC
+        - file: ../../../../components/algorithm/arm_cortexM4lf_math.lib
+          category: library
+    - group: controller
+      files:
+        - file: ../../../../components/controller/pid.c
+          category: sourceC
+        - file: ../../../../components/controller/feedforward.c
+          category: sourceC
+        - file: ../../../../components/controller/Filter.c
+          category: sourceC
+    - group: devices
+      files:
+        - file: ../../../../components/devices/BMI088driver.c
+          category: sourceC
+        - file: ../../../../components/devices/BMI088Middleware.c
+          category: sourceC
+        - file: ../../../../components/devices/ist8310driver.c
+          category: sourceC
+        - file: ../../../../components/devices/ist8310driver_middleware.c
+          category: sourceC
+    - group: bsp
+      files:
+        - file: ../../../../bsp/bsp_delay.c
+          category: sourceC
+        - file: ../../../../bsp/bsp_led.c
+          category: sourceC
+        - file: ../../../../bsp/bsp_pwm.c
+          category: sourceC
+        - file: ../../../../bsp/bsp_spi.c
+          category: sourceC
+        - file: ../../../../bsp/bsp_can.c
+          category: sourceC
+    - group: Drivers/STM32F4xx_HAL_Driver
+      optimize: none
+      misc:
+        CPP:
+          - -xc++
+          - -fno-exceptions
+      files:
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+    - group: Middlewares/FreeRTOS
+      optimize: none
+      misc:
+        CPP:
+          - -xc++
+          - -fno-exceptions
+      files:
+        - file: ../../../../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Middlewares/Third_Party/FreeRTOS/Source/event_groups.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Middlewares/Third_Party/FreeRTOS/Source/list.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Middlewares/Third_Party/FreeRTOS/Source/timers.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS/cmsis_os.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+        - file: ../../../../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
+          category: sourceC
+          misc:
+            CPP:
+              - -xc++
+  constructed-files:
+    - file: ../../../RTE/_ins_task/RTE_Components.h
+      category: header
+  licenses:
+    - license: Apache-2.0
+      packs:
+        - pack: ARM::CMSIS@6.3.0
+        - pack: Keil::STM32F4xx_DFP@3.1.1
+      components:
+        - component: ARM::CMSIS:CORE@6.2.0
+    - license: BSD-3-Clause
+      packs:
+        - pack: Keil::STM32F4xx_DFP@3.1.1

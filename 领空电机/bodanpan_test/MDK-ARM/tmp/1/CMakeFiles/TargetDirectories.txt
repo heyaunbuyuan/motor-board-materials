@@ -1,0 +1,14 @@
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/database.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/ins_task+ins_task.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/Group_Application_MDK-ARM.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/Group_Application_User.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/Group_Drivers_CMSIS.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/Group_application.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/Group_algorithm.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/Group_controller.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/Group_devices.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/Group_bsp.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/Group_Drivers_STM32F4xx_HAL_Driver.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/Group_Middlewares_FreeRTOS.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/edit_cache.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/1/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,37 @@
+# ===== Keil / MDK 编译输出 =====
+**/MDK-ARM/Objects/
+**/MDK-ARM/Listings/
+**/DebugConfig/
+*.o
+*.d
+*.crf
+*.axf
+*.lst
+*.map
+*.dep
+*.bak
+*.iex
+*.lnp
+*.build_log.htm
+*.uvguix.*
+*.scvd
+*.disno
+*.disnox
+*.Archer
+*.build/
+*.build_log.htm
+
+# ===== 其他构建/缓存目录 =====
+__pycache__/
+*.pyc
+build/
+dist/
+
+# ===== 系统与编辑器杂项 =====
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.swp
+.vscode/
+.idea/

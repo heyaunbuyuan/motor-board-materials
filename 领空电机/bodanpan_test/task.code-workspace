@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "MDK-ARM",
+			"path": "MDK-ARM"
+		}
+	],
+	"settings": {
+		"debug.hideSlowPreLaunchWarning": true,
+		"debug.showInStatusBar": "never",
+		"clangd.arguments": [
+			"--compile-commands-dir=d:\\MCU\\New Folder\\18.ins_task\\MDK-ARM\\out\\ins_task\\ins_task"
+		],
+		"editor.fontSize": 10
+	}
+}

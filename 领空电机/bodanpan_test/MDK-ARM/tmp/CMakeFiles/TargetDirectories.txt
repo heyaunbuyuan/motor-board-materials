@@ -1,0 +1,8 @@
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/database.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/ins_task+ins_task.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/ins_task+ins_task-build.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/ins_task+ins_task-configure.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/ins_task+ins_task-executes.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/ins_task+ins_task-database.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/edit_cache.dir
+D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/rebuild_cache.dir

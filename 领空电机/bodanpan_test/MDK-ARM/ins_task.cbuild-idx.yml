@@ -1,0 +1,21 @@
+build-idx:
+  generated-by: csolution version 2.13.0+p3-g40b6564e
+  csolution: ins_task.csolution.yml
+  tmpdir: tmp
+  cprojects:
+    - cproject: ins_task.cproject.yml
+  cbuilds:
+    - cbuild: out/ins_task/ins_task/ins_task+ins_task.cbuild.yml
+      project: ins_task
+      configuration: +ins_task
+      messages:
+        errors:
+          - file 'D:/MCU/New Folder/18.ins_task/MDK-ARM/ins_task_ins_task.sct' was not found
+        warnings:
+          - file 'D:/MCU/New Folder/18.ins_task/MDK-ARM/.cmsis/ins_task+ins_task.dbgconf' not found; use --update-rte
+        info:
+          - ins_task.cbuild-pack.yml - file is already up-to-date
+          - ins_task+ins_task.cbuild.yml - file is already up-to-date
+      packs-unused:
+        - pack: ARM::CMSIS-DSP@1.16.2
+        - pack: ARM::CMSIS-NN@4.1.0

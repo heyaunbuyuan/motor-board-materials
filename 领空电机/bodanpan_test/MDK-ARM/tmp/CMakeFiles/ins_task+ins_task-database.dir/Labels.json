@@ -1,0 +1,37 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/ins_task+ins_task-database"
+		},
+		{
+			"file" : "D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/CMakeFiles/ins_task+ins_task-database.rule"
+		},
+		{
+			"file" : "D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-database.rule"
+		},
+		{
+			"file" : "D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-configure.rule"
+		},
+		{
+			"file" : "D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-patch.rule"
+		},
+		{
+			"file" : "D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-update.rule"
+		},
+		{
+			"file" : "D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-download.rule"
+		},
+		{
+			"file" : "D:/MCU/New Folder/18.ins_task/MDK-ARM/tmp/ins_task+ins_task/src/ins_task+ins_task-stamp/ins_task+ins_task-mkdir.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"ins_task+ins_task"
+		],
+		"name" : "ins_task+ins_task-database"
+	}
+}
